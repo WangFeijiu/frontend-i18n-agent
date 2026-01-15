@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ES2020",
+    "outDir": "dist",
+    "strict": false,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "paths": {
+      "@modelcontextprotocol/sdk/server": ["./node_modules/@modelcontextprotocol/sdk/dist/esm/server/index.js"],
+      "@modelcontextprotocol/sdk/server/*": ["./node_modules/@modelcontextprotocol/sdk/dist/esm/server/*.js", "./node_modules/@modelcontextprotocol/sdk/dist/esm/server/*"],
+      "@modelcontextprotocol/sdk/client": ["./node_modules/@modelcontextprotocol/sdk/dist/esm/client/index.js"],
+      "@modelcontextprotocol/sdk/shared": ["./node_modules/@modelcontextprotocol/sdk/dist/esm/shared/index.js"],
+      "@modelcontextprotocol/sdk/types": ["./node_modules/@modelcontextprotocol/sdk/dist/esm/types.js"]
+    }
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"]
+}

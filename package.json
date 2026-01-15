@@ -1,0 +1,44 @@
+{
+    "name": "frontend-i18n-agent",
+    "version": "1.0.0",
+    "description": "MCP Server + Agent Client for React/Taro i18n automation",
+    "type": "module",
+    "main": "dist/server.js",
+    "scripts": {
+        "build": "tsc",
+        "start": "node --import tsx/esm dist/server.js",
+        "dev:server": "node --import tsx/esm src/server.ts",
+        "dev:client": "node --import tsx/esm src/client.ts",
+        "test": "node --import tsx/esm src/test-client.ts"
+    },
+    "keywords": [
+        "mcp",
+        "i18n",
+        "automation",
+        "react"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "@babel/core": "^7.23.0",
+        "@babel/generator": "^7.23.0",
+        "@babel/parser": "^7.23.0",
+        "@babel/traverse": "^7.23.0",
+        "@babel/types": "^7.23.0",
+        "@modelcontextprotocol/sdk": "^1.25.2",
+        "fast-glob": "^3.3.3",
+        "fs-extra": "^11.2.0",
+        "glob": "^10.3.10"
+    },
+    "devDependencies": {
+        "@types/babel__core": "^7.20.5",
+        "@types/babel__generator": "^7.6.8",
+        "@types/babel__traverse": "^7.20.5",
+        "@types/fs-extra": "^11.0.4",
+        "@types/node": "^20.10.5",
+        "ts-node": "^10.9.2",
+        "tsconfig-paths": "^4.2.0",
+        "tsx": "^4.21.0",
+        "typescript": "^5.3.3"
+    }
+}

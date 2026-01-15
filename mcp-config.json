@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+        "frontend-i18n-agent": {
+            "command": "node",
+            "args": ["--import", "tsx/esm", "e:/vs code/Microsoft VS Code/frontend-i18n-agent/dist/server.js"]
+        }
+    }
+}
